@@ -1,0 +1,20 @@
+{
+  "name": "real-time-chat",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "ioredis": "^5.10.1",
+    "node-redis": "^0.1.7",
+    "redis": "^5.11.0",
+    "serve-handler": "^6.1.7",
+    "ws": "^8.20.0"
+  }
+}
