@@ -9,4 +9,6 @@ Small Node.js examples for experimenting with messaging patterns and queue-backe
 - `pubsub-amqp`: a WebSocket chat server backed by RabbitMQ fanout exchange, plus a small history service that persists messages with LevelDB.
 - `pubsub-redis-streams`: a chat server backed by Redis Streams, using the stream itself as the message log and replay source.
 - `zero-mq-peer-to-peer`: multiple chat nodes that sync messages with ZeroMQ publisher/subscriber sockets.
+- `task-distribution-amqp`: a RabbitMQ-backed worker queue that splits a SHA-1 brute-force search into batches, lets workers consume tasks one at a time, and sends matches to a results queue.
+- `task-distribution-streams`: the Redis Streams version of the same distributed brute-force demo, using a consumer group for workers and a separate results stream for matches.
 - `task-distribution-zmq`: a simple distributed work queue using ZeroMQ push/pull sockets to brute-force a SHA-1 hash.
