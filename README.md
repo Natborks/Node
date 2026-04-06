@@ -12,3 +12,5 @@ Small Node.js examples for experimenting with messaging patterns and queue-backe
 - `task-distribution-amqp`: a RabbitMQ-backed worker queue that splits a SHA-1 brute-force search into batches, lets workers consume tasks one at a time, and sends matches to a results queue.
 - `task-distribution-streams`: the Redis Streams version of the same distributed brute-force demo, using a consumer group for workers and a separate results stream for matches.
 - `task-distribution-zmq`: a simple distributed work queue using ZeroMQ push/pull sockets to brute-force a SHA-1 hash.
+- `correlation-id`: a local request/reply example over Node child-process messaging, where replies are matched back to callers with correlation IDs.
+- `return-addres-amqp`: a RabbitMQ request/reply example that uses `replyTo` and `correlationId` message properties to route responses.
