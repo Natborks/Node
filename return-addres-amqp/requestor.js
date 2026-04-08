@@ -13,7 +13,7 @@ async function sendRandomRequest() {
 
 for (let i = 0; i < 20; i++) {
   await sendRandomRequest()
-  await setTimeout(1000)
+  await setTimeout(100)
 }
 
 request.destroy()

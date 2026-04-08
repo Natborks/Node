@@ -20,3 +20,4 @@ Most of the folders focus on one pattern at a time so the moving parts stay easy
 - `task-distribution-zmq`: a simple distributed work queue using ZeroMQ push/pull sockets to brute-force a SHA-1 hash.
 - `correlation-id`: a local request/reply example over Node child-process messaging, where replies are matched back to callers with correlation IDs.
 - `return-addres-amqp`: a RabbitMQ request/reply example that uses `replyTo` and `correlationId` message properties to route responses.
+- `return-address-amqp-initialization-queues`: a RabbitMQ request/reply variant that adds a startup delay in the request client and buffers requests in memory until the AMQP connection and temporary reply queue are ready.
